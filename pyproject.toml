@@ -1,0 +1,22 @@
+[project]
+name = "task-31"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Gayatri Tayade", email = "gayatri26408@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain-huggingface>=1.2.2",
+    "python-dotenv>=1.2.3",
+    "torch>=2.13.0",
+    "transformers>=5.15.1",
+]
+
+[project.scripts]
+task-31 = "task_31:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
